@@ -12,13 +12,17 @@
   <!-- Open Graph / Compartilhamento Social -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
+  <meta property="og:url" content="https://pixelstudio-land.github.io/Verao-Bronze/">
   <meta property="og:title" content="Verão Bronze — Milly Melo | Bronzeamento e Depilação em Natal/RN">
   <meta property="og:description" content="Marquinha definida e depilação com atendimento para mulheres e homens na Rua Dr. Mário Santiago, 533 — Rocas, Natal/RN.">
-  <meta property="og:image" content="assets/img/hero-milly.webp">
+  <meta property="og:image" content="https://pixelstudio-land.github.io/Verao-Bronze/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Verão Bronze — Milly Melo: Marquinha definida e depilação em Natal/RN">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Verão Bronze — Milly Melo | Natal/RN">
   <meta name="twitter:description" content="Bronzeamento na fita e depilação para mulheres e homens nas Rocas, Natal/RN.">
-  <meta name="twitter:image" content="assets/img/hero-milly.webp">
+  <meta name="twitter:image" content="https://pixelstudio-land.github.io/Verao-Bronze/assets/img/og-cover.jpg">
 
   <!-- Aplica tema salvo antes do primeiro paint (evita flash) -->
   <script>
@@ -266,51 +270,53 @@
           <!-- Composição editorial em camadas: retrato + miniatura flutuante de resultado -->
           <figure class="hero-media">
             <div class="hero-composition" id="hero-composition">
-              <!-- Placa traseira tonal de profundidade -->
-              <div class="hero-backplate" aria-hidden="true"></div>
+              <div class="hero-portrait-wrap">
+                <!-- Placa traseira tonal de profundidade (alinhada ao retrato em todas as telas) -->
+                <div class="hero-backplate" aria-hidden="true"></div>
 
-              <!-- Selo solar giratório sutil fora do rosto -->
-              <svg class="hero-dial" viewBox="0 0 140 140" aria-hidden="true">
-                <defs>
-                  <path id="dial-path" d="M 70,70 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0"/>
-                </defs>
-                <text font-size="10.2" font-weight="700" letter-spacing="3.2" fill="currentColor">
-                  <textPath href="#dial-path">VERÃO BRONZE • NATAL/RN • ROCAS • </textPath>
-                </text>
-              </svg>
+                <!-- Selo solar giratório sutil fora do rosto (desktop) -->
+                <svg class="hero-dial" viewBox="0 0 140 140" aria-hidden="true">
+                  <defs>
+                    <path id="dial-path" d="M 70,70 m -52,0 a 52,52 0 1,1 104,0 a 52,52 0 1,1 -104,0"/>
+                  </defs>
+                  <text font-size="10.2" font-weight="700" letter-spacing="3.2" fill="currentColor">
+                    <textPath href="#dial-path">VERÃO BRONZE • NATAL/RN • ROCAS • </textPath>
+                  </text>
+                </svg>
 
-              <!-- Retrato principal limpo -->
-              <div class="hero-frame" id="hero-frame">
-                <button
-                  type="button"
-                  class="hero-frame__btn"
-                  data-lightbox-index="4"
-                  aria-label="Ampliar retrato de Milly Melo, fundadora da Verão Bronze"
-                >
-                  <img
-                    src="assets/img/hero-milly.webp"
-                    alt="Milly Melo, fundadora da Verão Bronze, em luz dourada segurando tesoura e fita de bronzeamento em Natal/RN"
-                    width="1040"
-                    height="1300"
-                    loading="eager"
-                    fetchpriority="high"
-                    decoding="async"
-                    class="hero-img"
+                <!-- Retrato principal limpo -->
+                <div class="hero-frame" id="hero-frame">
+                  <button
+                    type="button"
+                    class="hero-frame__btn"
+                    data-lightbox-index="4"
+                    aria-label="Milly Melo — Fundadora · Verão Bronze. Ampliar retrato"
                   >
-                  <span class="hero-frame__scrim" aria-hidden="true"></span>
-                  <span class="hero-frame__caption">
-                    <span class="hero-frame__name">Milly Melo</span>
-                    <span class="hero-frame__role">Fundadora · Verão Bronze</span>
-                  </span>
-                  <span class="hero-frame__expand" aria-hidden="true">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                      <polyline points="15 3 21 3 21 9"></polyline>
-                      <polyline points="9 21 3 21 3 15"></polyline>
-                      <line x1="21" y1="3" x2="14" y2="10"></line>
-                      <line x1="3" y1="21" x2="10" y2="14"></line>
-                    </svg>
-                  </span>
-                </button>
+                    <img
+                      src="assets/img/hero-milly.webp"
+                      alt="Milly Melo, fundadora da Verão Bronze, em luz dourada segurando tesoura e fita de bronzeamento em Natal/RN"
+                      width="1040"
+                      height="1300"
+                      loading="eager"
+                      fetchpriority="high"
+                      decoding="async"
+                      class="hero-img"
+                    >
+                    <span class="hero-frame__scrim" aria-hidden="true"></span>
+                    <span class="hero-frame__caption">
+                      <span class="hero-frame__name">Milly Melo</span>
+                      <span class="hero-frame__role">Fundadora · Verão Bronze</span>
+                    </span>
+                    <span class="hero-frame__expand" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <polyline points="9 21 3 21 3 15"></polyline>
+                        <line x1="21" y1="3" x2="14" y2="10"></line>
+                        <line x1="3" y1="21" x2="10" y2="14"></line>
+                      </svg>
+                    </span>
+                  </button>
+                </div>
               </div>
 
               <!-- Cartão de profundidade flutuante (fora do retrato principal) -->
@@ -318,7 +324,7 @@
                 type="button"
                 class="hero-peek"
                 data-lightbox-index="0"
-                aria-label="Ver resultado real Glow solar em tela cheia"
+                aria-label="Resultado real Glow solar — ver detalhe em tela cheia"
               >
                 <span class="hero-peek__thumb">
                   <img
