@@ -13,7 +13,7 @@
   const STUDIO_CONFIG = {
     brandName: 'Verão Bronze',
     specialist: 'Milly Melo',
-    whatsappNumber: '5511913393797', // (11) 91339-3797 — substituir pelo oficial da Milly Melo após confirmação
+    whatsappNumber: '558496164712', // +55 84 9616-4712 — WhatsApp oficial Milly Melo (Natal/RN)
     instagramUrl: 'https://www.instagram.com/veraobronzem/',
     addressFull: 'Rua Doutor Mário Santiago, 533 — Rocas, Natal/RN',
     defaultUtm: {
