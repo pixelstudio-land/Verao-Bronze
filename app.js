@@ -3,8 +3,8 @@
 
   /**
    * =========================================================================
-   * CONFIGURAÇÃO OFICIAL — VERÃO BRONZE (MILLY MELO)
-   * Antes de publicar, valide e preencha o número oficial abaixo com a Milly.
+   * CONFIGURAÇÃO OFICIAL — VERÃO BRONZE (JULLY MELO)
+   * Antes de publicar, valide e preencha o número oficial abaixo com a Jully.
    * Exemplo em formato internacional: '5584999999999' (DDI + DDD + número).
    * Enquanto estiver vazio (''), clicar em qualquer botão abre a prévia
    * inteligente com a mensagem pronta para copiar ou enviar manualmente.
@@ -12,8 +12,8 @@
    */
   const STUDIO_CONFIG = {
     brandName: 'Verão Bronze',
-    specialist: 'Milly Melo',
-    whatsappNumber: '558496164712', // +55 84 9616-4712 — WhatsApp oficial Milly Melo (Natal/RN)
+    specialist: 'Jully Melo',
+    whatsappNumber: '558496164712', // +55 84 9616-4712 — WhatsApp oficial Jully Melo (Natal/RN)
     instagramUrl: 'https://www.instagram.com/veraobronzem/',
     addressFull: 'Rua Doutor Mário Santiago, 533 — Rocas, Natal/RN',
     defaultUtm: {
@@ -57,12 +57,12 @@
       waTopic: 'bronzeamento na fita'
     },
     {
-      src: 'assets/img/hero-milly.webp',
-      alt: 'Milly Melo, fundadora da Verão Bronze, em luz dourada segurando tesoura e fita de bronzeamento em Natal/RN',
+      src: 'assets/img/hero-jully.webp',
+      alt: 'Jully Melo, fundadora da Verão Bronze, em luz dourada segurando tesoura e fita de bronzeamento em Natal/RN',
       cat: 'Especialista · Natal/RN',
-      title: 'Milly Melo — Verão Bronze',
+      title: 'Jully Melo — Verão Bronze',
       desc: 'Atendimento direto para mulheres e homens em bronzeamento na fita e depilação na Rua Dr. Mário Santiago, 533 — Rocas.',
-      waTopic: 'um horário com a Milly Melo'
+      waTopic: 'um horário com a Jully Melo'
     }
   ];
 
